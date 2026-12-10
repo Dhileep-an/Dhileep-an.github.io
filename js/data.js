@@ -1,0 +1,347 @@
+/* ==========================================================================
+   AETHER // OS — Portfolio Data Registry
+   ========================================================================== */
+
+export const PROFILE = {
+ avatar: "./assets/images/profile.jpg",
+  name: "Dhileepan Alagiri",
+  handle: "Dhileep-an",
+  headline: "Computer Science & Engineering Undergraduate | AI/ML, Python & IoT Developer",
+  education: {
+    degree: "B.E. in Computer Science and Engineering",
+    period: "2024 – 2028",
+    institution: "Sathyabama Institute of Science and Technology, Deemed to be University",
+    section: "Section A3",
+    regNo: "44110156"
+  },
+  location: "Chennai, Tamil Nadu, India",
+  // Update this contact email and Credly public profile URL when deploying personally
+  email: "dhileepan.alagiri@aether-os.dev",
+  links: {
+    github: "https://github.com/Dhileep-an",
+    linkedin: "https://www.linkedin.com/in/dhileepan-a-ab3509302/",
+    credly: "https://www.credly.com/"
+  }
+};
+
+export const SKILL_CATEGORIES = [
+  {
+    id: "languages",
+    title: "Languages",
+    code: "LANG // CORE",
+    skills: [
+      "Python",
+      "Java",
+      "C",
+      "SQL",
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)"
+    ]
+  },
+  {
+    id: "ai-ml",
+    title: "AI, ML & Computer Vision",
+    code: "NEURAL // AI",
+    skills: [
+      "Machine Learning",
+      "Generative AI",
+      "OpenCV",
+      "Local LLM Inference (Ollama: phi3:mini)",
+      "Local LLM Inference (Ollama: qwen2.5-coder:3b)",
+      "Embeddings (nomic-embed-text)",
+      "Data Quality & Preprocessing"
+    ]
+  },
+  {
+    id: "cloud-iot",
+    title: "Cloud, IoT & Tools",
+    code: "INFRA // OPS",
+    skills: [
+      "AWS (Educate Certified)",
+      "Oracle Cloud Infrastructure (OCI)",
+      "Blynk IoT Cloud",
+      "Linux (Linux Mint Xfce)",
+      "Git & GitHub",
+      "Salesforce Trailhead",
+      "Google Analytics (GA4)"
+    ]
+  }
+];
+
+export const PROJECTS = [
+  {
+    id: "last-wave",
+    title: "Last Wave",
+    category: "Mobile / UI & Audio App",
+    filterKey: "ui-audio",
+    status: "DEPLOYED CONCEPT",
+    description:
+      "A modern music streaming and audio player application featuring a dark neon aesthetic, custom waveform visuals, and Morse-code-inspired branding accents.",
+    stack: ["Audio UI", "Waveform Visuals", "Dark Neon Design", "Morse Branding", "ES6+ / Mobile UI"],
+    architecture:
+      "Component-driven media playback interface engineered around high-contrast dark surfaces, synchronized waveform visualization states, and rhythmic Morse-code visual identity tokens.",
+    highlights: [
+      "Custom dark-neon media player layout with responsive playback controls and queue state.",
+      "Dynamic waveform visualization aesthetics tuned for low-glare night listening.",
+      "Distinctive Morse-code-inspired geometric branding accents across headers and badges."
+    ],
+    metrics: [
+      { label: "Domain", value: "Audio & Media UI" },
+      { label: "Theme", value: "Dark Neon / Morse" },
+      { label: "Focus", value: "Interactive UX" }
+    ],
+    repoUrl: "https://github.com/Dhileep-an"
+  },
+  {
+    id: "iot-water-quality",
+    title: "IoT Water Quality Monitoring System",
+    category: "IoT & Hardware",
+    filterKey: "iot",
+    status: "HARDWARE TELEMETRY",
+    description:
+      "Real-time water quality telemetry system utilizing signal amplification and the Blynk mobile dashboard for live remote parameter monitoring and control.",
+    stack: ["Blynk IoT Cloud", "Signal Amplification", "Embedded Sensors", "Real-Time Telemetry", "C / IoT"],
+    architecture:
+      "Sensor probe front-end paired with analog signal amplification stages feeding microcontroller telemetry streams directly into Blynk IoT Cloud virtual pins for real-time mobile monitoring.",
+    highlights: [
+      "Analog signal conditioning & amplification for reliable sensor voltage readings.",
+      "Live remote parameter monitoring and threshold alerts via the Blynk mobile dashboard.",
+      "Bidirectional hardware control hooks for remote calibration and actuator switching."
+    ],
+    metrics: [
+      { label: "Cloud Bridge", value: "Blynk IoT Cloud" },
+      { label: "Signal Path", value: "Amplified Analog" },
+      { label: "Telemetry", value: "Real-Time Live" }
+    ],
+    repoUrl: "https://github.com/Dhileep-an"
+  },
+  {
+    id: "earthquake-damage-prediction",
+    title: "Earthquake Damage Prediction",
+    category: "Machine Learning & Data Science",
+    filterKey: "ml",
+    status: "ML PIPELINE",
+    description:
+      "Supervised machine learning pipeline trained on structural and seismic datasets to classify and predict building damage severity.",
+    stack: ["Python", "Supervised ML", "Data Preprocessing", "Feature Engineering", "Classification"],
+    architecture:
+      "End-to-end supervised learning workflow covering raw seismic/structural data cleaning, categorical encoding, imbalanced class handling, and multi-grade damage severity classification.",
+    highlights: [
+      "Data quality audit and preprocessing pipeline handling structural, geographic, and foundation attributes.",
+      "Evaluated supervised classification models to predict post-seismic building damage grades.",
+      "Reproducible feature engineering workflow designed for actionable disaster-response insights."
+    ],
+    metrics: [
+      { label: "Task Type", value: "Multi-Class ML" },
+      { label: "Input Data", value: "Structural & Seismic" },
+      { label: "Core Stack", value: "Python / Data Science" }
+    ],
+    repoUrl: "https://github.com/Dhileep-an"
+  },
+  {
+    id: "cloud-file-manager",
+    title: "Cloud File Manager",
+    category: "Cloud & Web Systems",
+    filterKey: "cloud",
+    status: "WEB SYSTEM",
+    description:
+      "Web-based cloud storage and file organization interface supporting streamlined directory navigation, metadata inspection, and asset management.",
+    stack: ["Cloud Storage UX", "HTML5 / CSS3", "JavaScript (ES6+)", "Metadata Inspector", "Asset Routing"],
+    architecture:
+      "Modular browser-based workspace modeling hierarchical directory trees, file metadata panels, and clean asset organization workflows suitable for cloud object backends.",
+    highlights: [
+      "Hierarchical folder traversal with instant asset filtering and clean state updates.",
+      "Dedicated metadata inspection panel for tracking file types, sizes, and organization tags.",
+      "Responsive split-pane cloud explorer UI built for clarity and rapid file triage."
+    ],
+    metrics: [
+      { label: "Layer", value: "Cloud & Web UI" },
+      { label: "Capabilities", value: "Nav + Metadata" },
+      { label: "Design", value: "Modular ES6+" }
+    ],
+    repoUrl: "https://github.com/Dhileep-an"
+  },
+  {
+    id: "local-ai-rag-assistant",
+    title: "Local AI Coding & RAG Assistant",
+    category: "Generative AI / Systems",
+    filterKey: "genai",
+    status: "OFFLINE INFERENCE",
+    description:
+      "Offline-capable local AI workflow powered by Ollama (phi3:mini, qwen2.5-coder:3b, and nomic-embed-text) optimized for constrained hardware environments.",
+    stack: ["Ollama", "phi3:mini", "qwen2.5-coder:3b", "nomic-embed-text", "Python", "RAG / Linux Mint"],
+    architecture:
+      "Zero-cloud local inference stack combining quantized small language models (phi3:mini for reasoning, qwen2.5-coder:3b for code generation) with nomic-embed-text vector retrieval on Linux Mint Xfce.",
+    highlights: [
+      "100% offline inference and document retrieval with zero external API dependencies.",
+      "Model routing between general reasoning (phi3:mini) and code synthesis (qwen2.5-coder:3b).",
+      "Memory-conscious quantization and embedding chunking tuned for constrained hardware."
+    ],
+    metrics: [
+      { label: "Runtime", value: "Ollama (Offline)" },
+      { label: "Code Model", value: "qwen2.5-coder:3b" },
+      { label: "Embeddings", value: "nomic-embed-text" }
+    ],
+    repoUrl: "https://github.com/Dhileep-an"
+  }
+];
+
+export const TIMELINE = [
+  {
+    type: "internship",
+    role: "Remote Machine Learning Intern",
+    org: "Cognifyz IT Solutions",
+    period: "Internship",
+    summary:
+      "Built and submitted end-to-end machine learning models and predictive task deliverables, covering feature preparation, model training, and evaluation."
+  },
+  {
+    type: "internship",
+    role: "Remote Python Developer Intern",
+    org: "Parsebridge Solutions",
+    period: "Internship",
+    summary:
+      "Developed modular Python scripts and backend automation utilities focused on maintainability, clean data flows, and reliable execution."
+  },
+  {
+    type: "internship",
+    role: "Remote Python Developer Intern",
+    org: "Axonmet Technologies",
+    period: "Internship",
+    summary:
+      "Engineered Python application components and problem-solving modules tailored to structured software requirements."
+  },
+  {
+    type: "internship",
+    role: "Virtual Data Quality Assurance Intern",
+    org: "YuvaIntern",
+    period: "Internship",
+    summary:
+      "Performed dataset validation, cleaning, anomaly detection, and exploratory analysis using Python for Data Science."
+  },
+  {
+    type: "leadership",
+    role: "Campus Ambassador",
+    org: "MyGov Campus Ambassador Platform",
+    period: "Aug – Sep 2026",
+    summary:
+      "Led student outreach and digital civic engagement initiatives across campus communities, driving participation in national digital programs."
+  },
+  {
+    type: "leadership",
+    role: "Event & Community Engagement",
+    org: "Techno Summit 2025 & SDC Tamil Club — Sathyabama Institute of Science and Technology",
+    period: "2025 – Present",
+    summary:
+      "Active contributor to technical symposium coordination at Techno Summit 2025 and student cultural/technical community engagement with SDC Tamil Club."
+  },
+  {
+    type: "education",
+    role: "B.E. in Computer Science and Engineering",
+    org: "Sathyabama Institute of Science and Technology, Deemed to be University",
+    period: "2024 – 2028",
+    summary:
+      "Undergraduate studies in Computer Science & Engineering (Section A3, Reg. No: 44110156), Chennai, Tamil Nadu, India. Core focus on AI/ML, algorithms, Python systems, and IoT."
+  }
+];
+
+export const CREDENTIALS = [
+  {
+    id: "nsdc-imarticus",
+    issuer: "Imarticus Learning · NSDC",
+    title: "NSDC Certified — Machine Learning & AI (PRIDE Training)",
+    description:
+      "Industry-aligned training and certification in Machine Learning and Artificial Intelligence under the National Skill Development Corporation (NSDC) PRIDE initiative.",
+    badges: ["Machine Learning", "Artificial Intelligence", "NSDC Certified"],
+    layout: "wide",
+    linkUrl: null
+  },
+  {
+    id: "aws-educate",
+    issuer: "Amazon Web Services · Credly",
+    title: "AWS Educate Digital Badges",
+    description:
+      "Verified digital credentials covering Generative AI, Cloud Security, and Machine Learning Foundations hosted and verifiable on Credly.",
+    badges: ["Generative AI", "Cloud Security", "ML Foundations", "Verified on Credly"],
+    layout: "narrow",
+    linkUrl: "https://www.credly.com/"
+  },
+  {
+    id: "google-ga4",
+    issuer: "Google Skillshop",
+    title: "Google Analytics (GA4) Certification",
+    description:
+      "Validated proficiency in Google Analytics 4 event tracking, telemetry measurement, audience insights, and digital reporting.",
+    badges: ["GA4", "Event Telemetry", "Analytics"],
+    layout: "narrow",
+    linkUrl: null
+  },
+  {
+    id: "swayam-nptel",
+    issuer: "SWAYAM · NPTEL",
+    title: "SWAYAM-NPTEL Coursework",
+    description:
+      "Completed structured academic coursework in Python for Data Science and Data Structures, strengthening algorithmic foundations and analytical coding.",
+    badges: ["Python for Data Science", "Data Structures", "NPTEL"],
+    layout: "wide",
+    linkUrl: null
+  }
+];
+
+/**
+ * Generates a clean plaintext resume string for one-click .TXT download.
+ * @returns {string}
+ */
+export function buildResumeText() {
+  const skillsLines = SKILL_CATEGORIES.map(
+    (cat) => `  - ${cat.title}: ${cat.skills.join(", ")}`
+  ).join("\n");
+
+  const projectLines = PROJECTS.map(
+    (p, idx) => `  ${idx + 1}. ${p.title} (${p.category})\n     ${p.description}`
+  ).join("\n\n");
+
+  const expLines = TIMELINE.filter((t) => t.type !== "education")
+    .map((t) => `  - ${t.role} | ${t.org} (${t.period})\n    ${t.summary}`)
+    .join("\n\n");
+
+  const certLines = CREDENTIALS.map(
+    (c) => `  - ${c.title} — ${c.issuer}`
+  ).join("\n");
+
+  return [
+    "========================================================================",
+    `${PROFILE.name.toUpperCase()} — DEVELOPER RESUME`,
+    `${PROFILE.headline}`,
+    "========================================================================",
+    `Location : ${PROFILE.location}`,
+    `GitHub   : ${PROFILE.links.github}`,
+    `LinkedIn : ${PROFILE.links.linkedin}`,
+    `Credly   : ${PROFILE.links.credly}`,
+    `Email    : ${PROFILE.email}`,
+    "",
+    "EDUCATION",
+    "---------",
+    `  ${PROFILE.education.degree} (${PROFILE.education.period})`,
+    `  ${PROFILE.education.institution}`,
+    `  ${PROFILE.education.section} | Reg. No: ${PROFILE.education.regNo}`,
+    "",
+    "TECHNICAL SKILLS",
+    "----------------",
+    skillsLines,
+    "",
+    "FEATURED PROJECTS",
+    "-----------------",
+    projectLines,
+    "",
+    "EXPERIENCE, INTERNSHIPS & LEADERSHIP",
+    "------------------------------------",
+    expLines,
+    "",
+    "CERTIFICATIONS & CREDENTIALS",
+    "----------------------------",
+    certLines,
+    ""
+  ].join("\n");
+}

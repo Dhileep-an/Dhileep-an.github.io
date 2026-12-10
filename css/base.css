@@ -1,0 +1,293 @@
+/* ==========================================================================
+   AETHER // OS — Base Reset, Background Layers & Print Styles
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--topbar-height) + 28px);
+  color-scheme: dark;
+  background-color: var(--bg-space);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-space);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-space);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(79, 142, 255, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.5);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+kbd {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.2;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 5px;
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Ambient Background Layers */
+.bg-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: var(--z-bg);
+}
+
+.matrix-canvas {
+  opacity: 0;
+  transition: opacity 400ms var(--ease-out);
+}
+
+.matrix-canvas.active {
+  opacity: 0.42;
+}
+
+.bg-grid-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-bg);
+  background-image:
+    linear-gradient(rgba(79, 142, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79, 142, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 0.9), transparent 80%);
+}
+
+.bg-radial-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-bg);
+  background:
+    radial-gradient(600px circle at 15% 18%, rgba(79, 142, 255, 0.12), transparent 60%),
+    radial-gradient(520px circle at 85% 25%, rgba(139, 92, 246, 0.11), transparent 60%),
+    radial-gradient(540px circle at 50% 88%, rgba(34, 211, 238, 0.08), transparent 60%);
+}
+
+/* Dual-Layer Magnetic Cursor (Desktop Fine Pointer Only) */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  border-radius: 50%;
+  z-index: var(--z-cursor);
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transition: opacity 200ms ease, width 180ms ease, height 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+.cursor-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 12px var(--accent-cyan);
+}
+
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid rgba(79, 142, 255, 0.65);
+  background: rgba(79, 142, 255, 0.05);
+}
+
+body.custom-cursor-active .cursor-dot,
+body.custom-cursor-active .cursor-ring {
+  opacity: 1;
+}
+
+body.custom-cursor-active .cursor-ring.is-hovering {
+  width: 48px;
+  height: 48px;
+  border-color: var(--accent-cyan);
+  background: rgba(34, 211, 238, 0.1);
+}
+
+/* Workspace Layout */
+.os-workspace {
+  position: relative;
+  z-index: var(--z-workspace);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: calc(var(--topbar-height) + 32px) 20px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 88px;
+}
+
+.os-section {
+  scroll-margin-top: calc(var(--topbar-height) + 28px);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.section-index {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-cyan);
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Typography Helpers */
+.gradient-text {
+  background: linear-gradient(120deg, var(--accent-blue), var(--accent-purple), var(--accent-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.accent-cyan { color: var(--accent-cyan); }
+.accent-blue { color: var(--accent-blue); }
+.accent-purple { color: var(--accent-purple); }
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .cursor-dot,
+  .cursor-ring {
+    display: none !important;
+  }
+}
+
+/* Print / Save as PDF Resume Formatting */
+@media print {
+  @page {
+    margin: 14mm;
+    size: A4;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 11pt;
+  }
+
+  .bg-canvas,
+  .bg-grid-overlay,
+  .bg-radial-glow,
+  .os-topbar,
+  .os-workspace,
+  .os-footer,
+  .floating-dock,
+  .boot-overlay,
+  .fast-track-drawer,
+  .toast-container,
+  .cursor-dot,
+  .cursor-ring,
+  #project-modal,
+  #command-palette,
+  #resume-modal .window-chrome,
+  #resume-modal .modal-backdrop {
+    display: none !important;
+  }
+
+  #resume-modal {
+    position: static !important;
+    display: block !important;
+    padding: 0 !important;
+  }
+
+  #resume-modal .resume-dialog {
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    background: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: #0f172a !important;
+  }
+
+  .resume-preview-content {
+    padding: 0 !important;
+    overflow: visible !important;
+    max-height: none !important;
+    color: #0f172a !important;
+  }
+
+  .resume-preview-content * {
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+}
