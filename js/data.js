@@ -184,6 +184,29 @@ export const PROJECTS = [
       { label: "Embeddings", value: "nomic-embed-text" }
     ],
     repoUrl: "https://github.com/Dhileep-an"
+  },
+  {
+    id: "aether-os-portfolio",
+    title: "AETHER // OS Developer Portfolio",
+    category: "Cloud & Web Systems",
+    filterKey: "cloud",
+    status: "LIVE // DEPLOYED",
+    description:
+      "Zero-dependency modular web portfolio designed as a browser-based operating system featuring a neural particle canvas, interactive bash terminal, Cmd/Ctrl+K command palette, and live resume generator.",
+    stack: ["HTML5", "CSS3", "JavaScript (ES6+)", "Canvas API", "GitHub Pages"],
+    architecture:
+      "Modular vanilla ES6 architecture with zero external runtime frameworks, pairing an HTML5 Canvas neural particle engine with a state-driven OS window manager, command palette, and terminal shell.",
+    highlights: [
+      "Engineered a zero-dependency ES6 module architecture requiring no Node.js build pipeline.",
+      "Built an interactive Cyber Terminal, Command Palette (Ctrl+K), and Recruiter Fast-Track drawer.",
+      "Deployed globally via GitHub Pages (https://dhileep-an.github.io/) with glassmorphism UI and reduced-motion support."
+    ],
+    metrics: [
+      { label: "Architecture", value: "Zero-Dep ES6" },
+      { label: "Live Host", value: "GitHub Pages" },
+      { label: "Interactive", value: "OS Shell + Canvas" }
+    ],
+    repoUrl: "https://github.com/Dhileep-an/Dhileep-an.github.io"
   }
 ];
 
