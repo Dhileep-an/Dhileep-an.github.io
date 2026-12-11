@@ -2,7 +2,7 @@
    AETHER // OS — Main Entry Point
    ========================================================================== */
 
-import { PROFILE } from "./data.js";
+import { PROFILE } from "./data.js?v=2";
 import {
   initNeuralCanvas,
   initMagneticCursor,
