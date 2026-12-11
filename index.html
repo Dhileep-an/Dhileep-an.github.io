@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="aether">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="AETHER // OS — Personal developer portfolio of Dhileepan Alagiri, Computer Science & Engineering Undergraduate specializing in AI/ML, Python, Cloud, and IoT." />
+  <meta name="description"
+    content="AETHER // OS — Personal developer portfolio of Dhileepan Alagiri, Computer Science & Engineering Undergraduate specializing in AI/ML, Python, Cloud, and IoT." />
   <meta name="theme-color" content="#05060a" />
   <title>AETHER // OS — Dhileepan Alagiri | AI/ML, Python &amp; IoT Developer</title>
 
   <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%234f8eff' stroke-width='2.5'/%3E%3Cpath d='M32 12L50 48H41L32 29L23 48H14L32 12Z' fill='%2322d3ee'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%238b5cf6'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%234f8eff' stroke-width='2.5'/%3E%3Cpath d='M32 12L50 48H41L32 29L23 48H14L32 12Z' fill='%2322d3ee'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%238b5cf6'/%3E%3C/svg%3E" />
 
   <!-- Modular Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css" />
@@ -16,6 +19,7 @@
   <link rel="stylesheet" href="css/components.css" />
   <link rel="stylesheet" href="css/sections.css" />
 </head>
+
 <body>
   <!-- Ambient Background Canvases -->
   <canvas id="neural-canvas" class="bg-canvas" aria-hidden="true"></canvas>
@@ -75,7 +79,8 @@
     </div>
 
     <div class="topbar-right">
-      <button id="fast-track-trigger" class="btn btn-ghost btn-sm" type="button" title="Recruiter Fast-Track (or Triple-Click anywhere)">
+      <button id="fast-track-trigger" class="btn btn-ghost btn-sm" type="button"
+        title="Recruiter Fast-Track (or Triple-Click anywhere)">
         <span aria-hidden="true">⚡</span>
         <span class="hide-sm">Fast-Track</span>
       </button>
@@ -110,14 +115,11 @@
           <!-- Avatar & Telemetry Column -->
           <div class="hero-identity-col">
             <div class="avatar-frame">
-              <div class="avatar-ring" ></div>
-              <img
-                src="./assets/images/profile.jpg"
-                alt="Dhileepan Alagiri"
-                class="avatar-img"
-              />
+              <div class="avatar-ring"></div>
+              <img src="./assets/images/profile.jpg" alt="Dhileepan Alagiri" class="avatar-img" />
               <!-- Automatic SVG Fallback shown if assets/images/profile.png is absent -->
-              <div id="profile-avatar-svg" class="avatar-svg-fallback hidden" role="img" aria-label="Dhileepan Alagiri Monogram Avatar">
+              <div id="profile-avatar-svg" class="avatar-svg-fallback hidden" role="img"
+                aria-label="Dhileepan Alagiri Monogram Avatar">
                 <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -132,17 +134,23 @@
                   </defs>
                   <rect width="220" height="220" fill="#080b14" />
                   <circle cx="110" cy="110" r="96" fill="url(#avatarGlow)" />
-                  <circle cx="110" cy="110" r="88" fill="none" stroke="url(#avatarGrad)" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.7" />
+                  <circle cx="110" cy="110" r="88" fill="none" stroke="url(#avatarGrad)" stroke-width="1.5"
+                    stroke-dasharray="8 6" opacity="0.7" />
                   <circle cx="110" cy="110" r="74" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.35" />
                   <!-- Geometric Neural Circuit Accents -->
-                  <path d="M28 110 H52 M168 110 H192 M110 28 V52 M110 168 V192" stroke="#4f8eff" stroke-width="1.5" opacity="0.5" />
+                  <path d="M28 110 H52 M168 110 H192 M110 28 V52 M110 168 V192" stroke="#4f8eff" stroke-width="1.5"
+                    opacity="0.5" />
                   <circle cx="52" cy="110" r="3" fill="#22d3ee" />
                   <circle cx="168" cy="110" r="3" fill="#8b5cf6" />
                   <circle cx="110" cy="52" r="3" fill="#4f8eff" />
                   <circle cx="110" cy="168" r="3" fill="#22d3ee" />
                   <!-- Monogram DA -->
-                  <text x="110" y="123" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="54" font-weight="700" letter-spacing="4" fill="url(#avatarGrad)">DA</text>
-                  <text x="110" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="3" fill="#94a3b8">AETHER // NODE</text>
+                  <text x="110" y="123" text-anchor="middle"
+                    font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="54" font-weight="700"
+                    letter-spacing="4" fill="url(#avatarGrad)">DA</text>
+                  <text x="110" y="152" text-anchor="middle"
+                    font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="3"
+                    fill="#94a3b8">AETHER // NODE</text>
                 </svg>
               </div>
               <span class="avatar-status-tag">
@@ -193,7 +201,9 @@
             </p>
 
             <p class="hero-summary">
-              Engineering intelligent, resilient software across machine learning pipelines, offline-capable local LLM workflows with Ollama, and real-time IoT hardware telemetry. Focused on modular Python backends, computer vision, and cloud-native architectures on AWS &amp; OCI.
+              Engineering intelligent, resilient software across machine learning pipelines, offline-capable local LLM
+              workflows with Ollama, and real-time IoT hardware telemetry. Focused on modular Python backends, computer
+              vision, and cloud-native architectures on AWS &amp; OCI.
             </p>
 
             <!-- Quick Telemetry Counters -->
@@ -229,20 +239,34 @@
             <!-- Social & Credential Links -->
             <div class="hero-links" aria-label="External Portfolio & Credential Links">
               <a href="https://github.com/Dhileep-an" target="_blank" rel="noopener noreferrer" class="social-pill">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
                 <span>GitHub (@Dhileep-an)</span>
               </a>
-              <a href="https://www.linkedin.com/in/dhileepan-a-ab3509302/" target="_blank" rel="noopener noreferrer" class="social-pill">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              <a href="https://www.linkedin.com/in/dhileepan-a-ab3509302/" target="_blank" rel="noopener noreferrer"
+                class="social-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
                 <span>LinkedIn</span>
               </a>
-              <a id="profile-credly-link" href="https://www.credly.com/" target="_blank" rel="noopener noreferrer" class="social-pill" title="Credly AWS Educate Badges">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15l-3.5 2 1-4-3-2.5 4-.3L12 6.5l1.5 3.7 4 .3-3 2.5 1 4z"/><circle cx="12" cy="12" r="10"/></svg>
+              <a id="profile-credly-link" href="https://www.credly.com/" target="_blank" rel="noopener noreferrer"
+                class="social-pill" title="Credly AWS Educate Badges">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <path d="M12 15l-3.5 2 1-4-3-2.5 4-.3L12 6.5l1.5 3.7 4 .3-3 2.5 1 4z" />
+                  <circle cx="12" cy="12" r="10" />
+                </svg>
                 <span>Credly Badges</span>
               </a>
-              <a href="https://leetcode.com/u/Dhileepan3009//" target="_blank" rel="noopener noreferrer" class="social-pill" title="LeetCode DSA Profile">
+              <a href="https://leetcode.com/u/Dhileepan3009//" target="_blank" rel="noopener noreferrer"
+                class="social-pill" title="LeetCode DSA Profile">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                  <path
+                    d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" />
                 </svg>
                 <span>LeetCode</span>
               </a>
@@ -267,13 +291,8 @@
       <div class="skills-toolbar">
         <div class="search-input-wrap">
           <span class="search-icon" aria-hidden="true">⌕</span>
-          <input
-            id="skills-search"
-            type="search"
-            class="os-input"
-            placeholder="Filter skills (e.g., Python, Ollama, AWS, OpenCV)..."
-            aria-label="Filter technical skills"
-          />
+          <input id="skills-search" type="search" class="os-input"
+            placeholder="Filter skills (e.g., Python, Ollama, AWS, OpenCV)..." aria-label="Filter technical skills" />
         </div>
         <span id="skills-count-badge" class="count-badge">0 modules loaded</span>
       </div>
@@ -372,14 +391,9 @@
           <label for="terminal-input" class="terminal-prompt">
             <span class="prompt-user">guest@aether</span>:<span class="prompt-path">~</span>$
           </label>
-          <input
-            id="terminal-input"
-            type="text"
-            class="terminal-input"
+          <input id="terminal-input" type="text" class="terminal-input"
             placeholder="Type a command (help, whoami, skills, projects, neofetch, hire, matrix, resume, clear)..."
-            spellcheck="false"
-            autocomplete="off"
-          />
+            spellcheck="false" autocomplete="off" />
         </form>
       </div>
     </section>
@@ -407,7 +421,8 @@
           <div class="contact-info-body">
             <h3>Open to Internships, AI/ML &amp; IoT Collaborations</h3>
             <p>
-              Based in Chennai, Tamil Nadu, India. Available for remote software engineering, Python backend automation, machine learning research, and IoT prototyping roles.
+              Based in Chennai, Tamil Nadu, India. Available for remote software engineering, Python backend automation,
+              machine learning research, and IoT prototyping roles.
             </p>
 
             <div class="email-copy-box">
@@ -443,25 +458,29 @@
             <div class="form-row-2">
               <div class="form-field">
                 <label for="contact-name">Sender Name</label>
-                <input id="contact-name" name="name" type="text" class="os-input" placeholder="Ada Lovelace" required minlength="2" />
+                <input id="contact-name" name="name" type="text" class="os-input" placeholder="Ada Lovelace" required
+                  minlength="2" />
                 <span class="field-error" id="error-name" aria-live="polite"></span>
               </div>
               <div class="form-field">
                 <label for="contact-email">Return Email</label>
-                <input id="contact-email" name="email" type="email" class="os-input" placeholder="ada@analytical.org" required />
+                <input id="contact-email" name="email" type="email" class="os-input" placeholder="ada@analytical.org"
+                  required />
                 <span class="field-error" id="error-email" aria-live="polite"></span>
               </div>
             </div>
 
             <div class="form-field">
               <label for="contact-subject">Transmission Subject</label>
-              <input id="contact-subject" name="subject" type="text" class="os-input" placeholder="ML Internship / Project Collaboration" required minlength="3" />
+              <input id="contact-subject" name="subject" type="text" class="os-input"
+                placeholder="ML Internship / Project Collaboration" required minlength="3" />
               <span class="field-error" id="error-subject" aria-live="polite"></span>
             </div>
 
             <div class="form-field">
               <label for="contact-message">Payload Message</label>
-              <textarea id="contact-message" name="message" rows="4" class="os-input" placeholder="Share details about the role, project, or timeline..." required minlength="10"></textarea>
+              <textarea id="contact-message" name="message" rows="4" class="os-input"
+                placeholder="Share details about the role, project, or timeline..." required minlength="10"></textarea>
               <span class="field-error" id="error-message" aria-live="polite"></span>
             </div>
 
@@ -533,7 +552,8 @@
           <span class="dot dot-green"></span>
         </div>
         <div id="inspector-window-path" class="chrome-title">app-inspector.bin</div>
-        <button class="modal-close-btn" type="button" data-close-modal="project-modal" aria-label="Close App Inspector">✕</button>
+        <button class="modal-close-btn" type="button" data-close-modal="project-modal"
+          aria-label="Close App Inspector">✕</button>
       </div>
       <div id="inspector-body" class="inspector-body">
         <!-- Populated dynamically -->
@@ -542,19 +562,14 @@
   </div>
 
   <!-- Command Palette (Cmd/Ctrl + K) -->
-  <div id="command-palette" class="os-modal hidden" role="dialog" aria-modal="true" aria-label="AETHER OS Command Palette">
+  <div id="command-palette" class="os-modal hidden" role="dialog" aria-modal="true"
+    aria-label="AETHER OS Command Palette">
     <div class="modal-backdrop" data-close-modal="command-palette"></div>
     <div class="modal-dialog glass-panel palette-dialog">
       <div class="palette-search-row">
         <span class="palette-prompt" aria-hidden="true">&gt;</span>
-        <input
-          id="palette-input"
-          type="text"
-          class="palette-input"
-          placeholder="Type a section, project, skill, or action..."
-          autocomplete="off"
-          spellcheck="false"
-        />
+        <input id="palette-input" type="text" class="palette-input"
+          placeholder="Type a section, project, skill, or action..." autocomplete="off" spellcheck="false" />
         <kbd>ESC</kbd>
       </div>
       <ul id="palette-results" class="palette-results" role="listbox"></ul>
@@ -584,7 +599,8 @@
           <button id="print-resume-btn" class="btn btn-outline btn-sm" type="button">
             🖨 Print / Save as PDF
           </button>
-          <button class="modal-close-btn" type="button" data-close-modal="resume-modal" aria-label="Close Resume Preview">✕</button>
+          <button class="modal-close-btn" type="button" data-close-modal="resume-modal"
+            aria-label="Close Resume Preview">✕</button>
         </div>
       </div>
       <div id="resume-preview-content" class="resume-preview-content">
@@ -594,13 +610,15 @@
   </div>
 
   <!-- Triple-Click Recruiter Fast-Track Drawer -->
-  <aside id="fast-track-drawer" class="fast-track-drawer glass-panel hidden" role="dialog" aria-modal="false" aria-label="Recruiter Fast-Track Drawer">
+  <aside id="fast-track-drawer" class="fast-track-drawer glass-panel hidden" role="dialog" aria-modal="false"
+    aria-label="Recruiter Fast-Track Drawer">
     <div class="drawer-header">
       <div>
         <span class="eyebrow-tag">RECRUITER FAST-TRACK</span>
         <h3>30-Second Candidate Snapshot</h3>
       </div>
-      <button id="close-fast-track-btn" class="modal-close-btn" type="button" aria-label="Close Recruiter Fast-Track">✕</button>
+      <button id="close-fast-track-btn" class="modal-close-btn" type="button"
+        aria-label="Close Recruiter Fast-Track">✕</button>
     </div>
     <div id="fast-track-body" class="drawer-body">
       <!-- Populated dynamically from data.js -->
@@ -613,4 +631,5 @@
   <!-- ES Module Entry Point -->
   <script type="module" src="js/main.js"></script>
 </body>
+
 </html>
