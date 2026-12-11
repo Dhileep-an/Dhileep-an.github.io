@@ -185,7 +185,7 @@ export const PROJECTS = [
     ],
     repoUrl: "https://github.com/Dhileep-an"
   },
-  {
+   {
     id: "aether-os-portfolio",
     title: "AETHER // OS Developer Portfolio",
     category: "Cloud & Web Systems",
