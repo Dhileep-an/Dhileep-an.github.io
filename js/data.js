@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AETHER // OS — Portfolio Data Registry
+   AETHER // OS â€” Portfolio Data Registry
    ========================================================================== */
 
 export const PROFILE = {
@@ -9,7 +9,7 @@ export const PROFILE = {
   headline: "Computer Science & Engineering Undergraduate | AI/ML, Python & IoT Developer",
   education: {
     degree: "B.E. in Computer Science and Engineering",
-    period: "2024 – 2028",
+    period: "2024 â€“ 2028",
     institution: "Sathyabama Institute of Science and Technology, Deemed to be University",
     section: "Section A3",
     regNo: "44110156"
@@ -250,15 +250,15 @@ export const TIMELINE = [
     type: "leadership",
     role: "Campus Ambassador",
     org: "MyGov Campus Ambassador Platform",
-    period: "Aug – Sep 2026",
+    period: "Aug â€“ Sep 2026",
     summary:
       "Led student outreach and digital civic engagement initiatives across campus communities, driving participation in national digital programs."
   },
   {
     type: "leadership",
     role: "Event & Community Engagement",
-    org: "Techno Summit 2025 & SDC Tamil Club — Sathyabama Institute of Science and Technology",
-    period: "2025 – Present",
+    org: "Techno Summit 2025 & SDC Tamil Club â€” Sathyabama Institute of Science and Technology",
+    period: "2025 â€“ Present",
     summary:
       "Active contributor to technical symposium coordination at Techno Summit 2025 and student cultural/technical community engagement with SDC Tamil Club."
   },
@@ -266,7 +266,7 @@ export const TIMELINE = [
     type: "education",
     role: "B.E. in Computer Science and Engineering",
     org: "Sathyabama Institute of Science and Technology, Deemed to be University",
-    period: "2024 – 2028",
+    period: "2024 â€“ 2028",
     summary:
       "Undergraduate studies in Computer Science & Engineering (Section A3, Reg. No: 44110156), Chennai, Tamil Nadu, India. Core focus on AI/ML, algorithms, Python systems, and IoT."
   }
@@ -275,8 +275,8 @@ export const TIMELINE = [
 export const CREDENTIALS = [
   {
     id: "nsdc-imarticus",
-    issuer: "Imarticus Learning · NSDC",
-    title: "NSDC Certified — Machine Learning & AI (PRIDE Training)",
+    issuer: "Imarticus Learning Â· NSDC",
+    title: "NSDC Certified â€” Machine Learning & AI (PRIDE Training)",
     description:
       "Industry-aligned training and certification in Machine Learning and Artificial Intelligence under the National Skill Development Corporation (NSDC) PRIDE initiative.",
     badges: ["Machine Learning", "Artificial Intelligence", "NSDC Certified"],
@@ -285,7 +285,7 @@ export const CREDENTIALS = [
   },
   {
     id: "aws-educate",
-    issuer: "Amazon Web Services · Credly",
+    issuer: "Amazon Web Services Â· Credly",
     title: "AWS Educate Digital Badges",
     description:
       "Verified digital credentials covering Generative AI, Cloud Security, and Machine Learning Foundations hosted and verifiable on Credly.",
@@ -305,7 +305,7 @@ export const CREDENTIALS = [
   },
   {
     id: "swayam-nptel",
-    issuer: "SWAYAM · NPTEL",
+    issuer: "SWAYAM Â· NPTEL",
     title: "SWAYAM-NPTEL Coursework",
     description:
       "Completed structured academic coursework in Python for Data Science and Data Structures, strengthening algorithmic foundations and analytical coding.",
@@ -333,12 +333,12 @@ export function buildResumeText() {
     .join("\n\n");
 
   const certLines = CREDENTIALS.map(
-    (c) => `  - ${c.title} — ${c.issuer}`
+    (c) => `  - ${c.title} â€” ${c.issuer}`
   ).join("\n");
 
   return [
     "========================================================================",
-    `${PROFILE.name.toUpperCase()} — DEVELOPER RESUME`,
+    `${PROFILE.name.toUpperCase()} â€” DEVELOPER RESUME`,
     `${PROFILE.headline}`,
     "========================================================================",
     `Location : ${PROFILE.location}`,
