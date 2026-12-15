@@ -3,7 +3,7 @@
    ========================================================================== */
 
 export const PROFILE = {
- avatar: "./assets/images/profile.jpg",
+  avatar: "./assets/images/profile.jpg",
   name: "Dhileepan Alagiri",
   handle: "Dhileep-an",
   headline: "Computer Science & Engineering Undergraduate | AI/ML, Python & IoT Developer",
@@ -70,6 +70,7 @@ export const SKILL_CATEGORIES = [
 ];
 
 export const PROJECTS = [
+
   {
     id: "last-wave",
     title: "Last Wave",
@@ -120,24 +121,25 @@ export const PROJECTS = [
     id: "earthquake-damage-prediction",
     title: "Earthquake Damage Prediction",
     category: "Machine Learning & Data Science",
-    filterKey: "ml",
-    status: "ML PIPELINE",
+    filterKey: "ml-ds",
+    status: "LIVE // DEPLOYED",
     description:
-      "Supervised machine learning pipeline trained on structural and seismic datasets to classify and predict building damage severity.",
-    stack: ["Python", "Supervised ML", "Data Preprocessing", "Feature Engineering", "Classification"],
+      "Full-stack seismic telemetry, P/S-wave early warning simulator, and Omori-Utsu aftershock & damage forecasting pipeline built on live USGS feeds.",
+    stack: ["Python", "FastAPI", "React", "TypeScript", "SciPy", "USGS API"],
     architecture:
-      "End-to-end supervised learning workflow covering raw seismic/structural data cleaning, categorical encoding, imbalanced class handling, and multi-grade damage severity classification.",
+      "End-to-end geophysical telemetry and statistical forecasting pipeline combining real-time USGS GeoJSON ingestion, P/S-wave propagation modeling, Aki's MLE b-value calibration, and Omori-Utsu Poisson aftershock probability estimation.",
     highlights: [
-      "Data quality audit and preprocessing pipeline handling structural, geographic, and foundation attributes.",
-      "Evaluated supervised classification models to predict post-seismic building damage grades.",
-      "Reproducible feature engineering workflow designed for actionable disaster-response insights."
+      "Real-time USGS earthquake feed streaming with interactive P-wave (6.0 km/s) and S-wave (3.5 km/s) early warning lead-time simulation.",
+      "FastAPI + SciPy aftershock forecasting engine computing 24h, 7d, and 30d Poisson probabilities via regional Reasenberg-Jones calibration.",
+      "Reproducible data preprocessing and multi-class seismic risk/damage modeling workflow for actionable disaster-response insights."
     ],
     metrics: [
-      { label: "Task Type", value: "Multi-Class ML" },
-      { label: "Input Data", value: "Structural & Seismic" },
-      { label: "Core Stack", value: "Python / Data Science" }
+      { label: "Task Type", value: "Forecasting & ML" },
+      { label: "Input Data", value: "USGS Live & Structural" },
+      { label: "Core Stack", value: "FastAPI / React / SciPy" }
     ],
-    repoUrl: "https://github.com/Dhileep-an"
+    repoUrl: "https://github.com/Dhileep-an/seismopulse",
+    liveUrl: "https://seismopulse-1.onrender.com"
   },
   {
     id: "cloud-file-manager",
@@ -162,30 +164,31 @@ export const PROJECTS = [
     ],
     repoUrl: "https://github.com/Dhileep-an"
   },
-  {
-    id: "local-ai-rag-assistant",
-    title: "Local AI Coding & RAG Assistant",
+   {
+    id: "offline-lab-evaluator",
+    title: "Offline-First Exam & Lab Code Evaluator",
     category: "Generative AI / Systems",
     filterKey: "genai",
-    status: "OFFLINE INFERENCE",
+    status: "LIVE // OFFLINE AI",
     description:
-      "Offline-capable local AI workflow powered by Ollama (phi3:mini, qwen2.5-coder:3b, and nomic-embed-text) optimized for constrained hardware environments.",
-    stack: ["Ollama", "phi3:mini", "qwen2.5-coder:3b", "nomic-embed-text", "Python", "RAG / Linux Mint"],
+      "100% offline CSE study and lab evaluation platform powered by Ollama (phi3:mini and nomic-embed-text), FastAPI, and an isolated multi-language subprocess sandbox.",
+    stack: ["FastAPI", "Ollama (phi3:mini)", "nomic-embed-text", "Python / Java / C", "NumPy RAG", "Tailwind CSS"],
     architecture:
-      "Zero-cloud local inference stack combining quantized small language models (phi3:mini for reasoning, qwen2.5-coder:3b for code generation) with nomic-embed-text vector retrieval on Linux Mint Xfce.",
+      "Local FastAPI server paired with lightweight NumPy JSON vector retrieval over uploaded lecture PDFs, isolated 5-second subprocess code execution, and progressive AI hinting.",
     highlights: [
-      "100% offline inference and document retrieval with zero external API dependencies.",
-      "Model routing between general reasoning (phi3:mini) and code synthesis (qwen2.5-coder:3b).",
-      "Memory-conscious quantization and embedding chunking tuned for constrained hardware."
+      "Extracts and embeds PDF lecture notes locally using pypdf, nomic-embed-text, and NumPy cosine similarity.",
+      "Generates 2-mark, 16-mark, and lab coding problems with automated Python, Java, and C test-case execution.",
+      "Provides 3-level progressive hints, code complexity grading, and downloadable Markdown revision sheets."
     ],
     metrics: [
-      { label: "Runtime", value: "Ollama (Offline)" },
-      { label: "Code Model", value: "qwen2.5-coder:3b" },
-      { label: "Embeddings", value: "nomic-embed-text" }
+      { label: "Runtime", value: "Ollama + FastAPI" },
+      { label: "Models", value: "phi3:mini + nomic" },
+      { label: "Sandbox", value: "Python / Java / C" }
     ],
-    repoUrl: "https://github.com/Dhileep-an"
+    repoUrl: "https://github.com/Dhileep-an/offline-lab-evaluator",
+    liveUrl: "https://dhileep-an.github.io/offline-lab-evaluator/"
   },
-   {
+  {
     id: "aether-os-portfolio",
     title: "AETHER // OS Developer Portfolio",
     category: "Cloud & Web Systems",

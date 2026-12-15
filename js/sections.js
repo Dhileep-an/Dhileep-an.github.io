@@ -2,7 +2,7 @@
    AETHER // OS — Portfolio Sections Renderer & Filter Logic
    ========================================================================== */
 
-import { SKILL_CATEGORIES, PROJECTS, TIMELINE, CREDENTIALS } from "./data.js?v=2";
+import { SKILL_CATEGORIES, PROJECTS, TIMELINE, CREDENTIALS } from "./data.js";
 import { escapeHtml } from "./utils.js";
 
 /**

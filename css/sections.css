@@ -47,7 +47,8 @@
   height: 262px;
   border-radius: 50%;
   object-fit: cover;
-  object-position: 35% 58%; /* Centers your face & glasses inside the circle */
+  object-position: 35% 58%;
+  /* Centers your face & glasses inside the circle */
   border: 2px solid rgba(79, 142, 255, 0.65);
   box-shadow: 0 0 24px rgba(79, 142, 255, 0.35);
   display: block;
@@ -640,18 +641,22 @@
   .hero-grid {
     grid-template-columns: 1fr;
   }
+
   .hero-identity-col {
     flex-direction: row;
     flex-wrap: wrap;
     align-items: stretch;
   }
+
   .avatar-frame,
   .sys-specs-card {
     flex: 1 1 250px;
   }
+
   .contact-grid {
     grid-template-columns: 1fr;
   }
+
   .bento-card,
   .bento-card.bento-wide,
   .bento-card.bento-narrow {
@@ -664,12 +669,15 @@
     gap: 64px;
     padding: calc(var(--topbar-height) + 20px) 14px 104px;
   }
+
   .hero-grid {
     padding: 18px;
   }
+
   .hero-metrics {
     grid-template-columns: 1fr;
   }
+
   .form-row-2 {
     grid-template-columns: 1fr;
   }
