@@ -99,7 +99,7 @@ export const PROJECTS = [
     title: "IoT Water Quality Monitoring System",
     category: "IoT & Hardware",
     filterKey: "iot",
-    status: "HARDWARE TELEMETRY",
+    status: "LIVE // DEPLOYED",
     description:
       "Real-time water quality telemetry system utilizing signal amplification and the Blynk mobile dashboard for live remote parameter monitoring and control.",
     stack: ["Blynk IoT Cloud", "Signal Amplification", "Embedded Sensors", "Real-Time Telemetry", "C / IoT"],
@@ -115,7 +115,8 @@ export const PROJECTS = [
       { label: "Signal Path", value: "Amplified Analog" },
       { label: "Telemetry", value: "Real-Time Live" }
     ],
-    repoUrl: "https://github.com/Dhileep-an"
+    repoUrl: "https://github.com/Dhileep-an/iot-water-quality-3d",
+    liveUrl: "https://iot-water-quality-3d.onrender.com"
   },
   {
     id: "earthquake-damage-prediction",
