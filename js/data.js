@@ -266,6 +266,38 @@ export const PROJECTS = [
     liveUrl: "https://dhileep-an.github.io"
   },
   {
+    id: "ar-solar-system",
+    title: "AR Solar System",
+    category: "Augmented Reality & 3D",
+    filterKey: "ar-3d",
+    status: "LIVE // DEPLOYED",
+    year: "August 2026",
+    repoUrl: "https://github.com/Dhileep-an/ar-solar-system",
+    liveUrl: "https://ar-solar-system.onrender.com",
+    description:
+      "An interactive Augmented Reality (AR) solar system experience and academic presentation designed to visualize planetary orbits, scale, and celestial mechanics in real-world space. Developed collaboratively at Sathyabama Institute of Science and Technology.",
+    stack: [
+      "Vite",
+      "TypeScript",
+      "Three.js",
+      "WebXR",
+      "Augmented Reality (AR)"
+    ],
+    architecture:
+      "Interactive 3D planetary visualization and AR presentation workflow enabling spatial exploration of orbital paths, relative scale, and celestial mechanics for classroom demonstrations.",
+    highlights: [
+      "Interactive 3D planetary models with orbital visualization",
+      "WebXR hit-test AR placement with automatic OrbitControls 3D fallback",
+      "Designed for immersive classroom and academic demonstrations",
+      "Collaborative team project with Sathyabama CSE peers (Dani Christ, Aditiya, Elliot Josiah, and Chandrakumar)"
+    ],
+    metrics: [
+      { label: "Timeline", value: "August 2026" },
+      { label: "Domain", value: "AR + 3D Education" },
+      { label: "Institution", value: "SIST Chennai" }
+    ]
+  },
+  {
     id: "academic-secondary-suite",
     title: "Secondary & Academic Engineering Suite",
     category: "Academic & Core Systems",
