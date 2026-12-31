@@ -3,7 +3,7 @@
    ========================================================================== */
 
 export const PROFILE = {
-  avatar: null,
+  avatar: "./assets/images/profile.jpg",
   name: "Dhileepan Alagiri",
   handle: "Dhileep-an",
   headline:
@@ -100,6 +100,7 @@ export const PROJECTS = [
       { label: "Memory DB", value: "data/bawa.db" },
       { label: "RAG Store", value: "data/documents.db" }
     ],
+    hasArchitectureModal: true,
     repoUrl: "https://github.com/Dhileep-an/BAWA-AI"
   },
   {
@@ -501,3 +502,81 @@ export function buildResumeText() {
     ""
   ].join("\n");
 }
+
+export const BAWA_ARCHITECTURE = {
+  id: "bawa-ai",
+  title: "BAWA AI — System Architecture & RAG Pipeline",
+  subtitle: "OFFLINE-FIRST LOCAL LLM // THREAD-SAFE TKINTER + OLLAMA + DUAL SQLITE",
+  path: "~/projects/bawa-ai/architecture-rag.hud",
+  layers: [
+    {
+      code: "LAYER 01 // GUI",
+      title: "Desktop GUI Layer",
+      name: "Tkinter Desktop Interface",
+      accent: "cyan",
+      details: [
+        "Streaming token output via thread-safe UI queue",
+        "Chat controls & instant Stop interruption",
+        "Document ingestion trigger & status checks"
+      ]
+    },
+    {
+      code: "LAYER 02 // INFERENCE",
+      title: "Inference Engine",
+      name: "Local Ollama Runtime",
+      accent: "sky",
+      badge: "phi4-mini",
+      details: [
+        "Local phi4-mini streaming responses",
+        "100% offline-first execution",
+        "Zero cloud API calls or external telemetry"
+      ]
+    }
+  ],
+  storage: [
+    {
+      code: "SQLITE // MEMORY",
+      title: "Conversational Memory",
+      dbPath: "data/bawa.db",
+      description: "Session history & bounded 20-message context recall for low-memory execution."
+    },
+    {
+      code: "SQLITE // VECTORS",
+      title: "Document Vector Store",
+      dbPath: "data/documents.db",
+      description: "Chunked embeddings generated locally via nomic-embed-text with source citations."
+    }
+  ],
+  ragPipeline: [
+    {
+      step: "01",
+      title: "Local Files",
+      detail: "PDF · DOCX · TXT · MD"
+    },
+    {
+      step: "02",
+      title: "Text Extraction & Chunking",
+      detail: "Overlapping text segments"
+    },
+    {
+      step: "03",
+      title: "Embedding",
+      detail: "nomic-embed-text → documents.db"
+    },
+    {
+      step: "04",
+      title: "Similarity Retrieval",
+      detail: "Semantic top-k matching"
+    },
+    {
+      step: "05",
+      title: "Prompt Augmentation",
+      detail: "Inject context + citations"
+    },
+    {
+      step: "06",
+      title: "Streaming Response",
+      detail: "phi4-mini → Tkinter GUI"
+    }
+  ]
+};

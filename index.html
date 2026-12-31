@@ -116,7 +116,10 @@
           <div class="hero-identity-col">
             <div class="avatar-frame">
               <div class="avatar-ring"></div>
-              <div id="profile-avatar-svg" class="avatar-svg-fallback" role="img"
+              <img src="./assets/images/profile.jpg" alt="Dhileepan Alagiri" class="avatar-img"
+                style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block;"
+                onerror="this.style.display='none'; document.getElementById('profile-avatar-svg').classList.remove('hidden');" />
+              <div id="profile-avatar-svg" class="avatar-svg-fallback hidden" role="img"
                 aria-label="Dhileepan Alagiri Monogram Emblem">
                 <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
                   <defs>
@@ -555,6 +558,26 @@
       </div>
       <div id="inspector-body" class="inspector-body">
         <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- BAWA AI Architecture & RAG Pipeline Modal -->
+  <div id="architecture-modal" class="os-modal hidden" role="dialog" aria-modal="true" aria-labelledby="arch-modal-title">
+    <div class="modal-backdrop" data-close-modal="architecture-modal"></div>
+    <div class="modal-dialog glass-panel arch-dialog">
+      <div class="window-chrome">
+        <div class="chrome-dots" aria-hidden="true">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div id="arch-window-path" class="chrome-title">~/projects/bawa-ai/architecture-rag.hud</div>
+        <button class="modal-close-btn" type="button" data-close-modal="architecture-modal"
+          aria-label="Close Architecture Modal">✕</button>
+      </div>
+      <div id="architecture-body" class="arch-body">
+        <!-- Populated dynamically by modals.js -->
       </div>
     </div>
   </div>
