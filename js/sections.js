@@ -114,10 +114,16 @@ export function initProjectsSection(onInspectProject) {
 
   let activeFilter = "all";
 
-  const categories = [
-    { key: "all", label: "All Apps" },
-    ...PROJECTS.map((p) => ({ key: p.filterKey, label: p.category }))
-  ];
+  const uniqueCats = [];
+  const seenKeys = new Set();
+  for (const p of PROJECTS) {
+    if (!seenKeys.has(p.filterKey)) {
+      seenKeys.add(p.filterKey);
+      uniqueCats.push({ key: p.filterKey, label: p.category });
+    }
+  }
+
+  const categories = [{ key: "all", label: "All Apps" }, ...uniqueCats];
 
   filterBar.innerHTML = categories
     .map(

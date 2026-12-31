@@ -55,9 +55,16 @@ export function openProjectInspector(projectId) {
         <span class="inspector-category">${escapeHtml(project.category)} · ${escapeHtml(project.status)}</span>
         <h2 id="inspector-title" class="inspector-title">${escapeHtml(project.title)}</h2>
       </div>
-      <a href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-        View on GitHub ↗
-      </a>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:flex-end;">
+        ${
+          project.liveUrl
+            ? `<a href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Demo ↗</a>`
+            : ""
+        }
+        <a href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          View on GitHub ↗
+        </a>
+      </div>
     </div>
 
     <p class="hero-summary">${escapeHtml(project.description)}</p>
