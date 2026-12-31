@@ -20,13 +20,14 @@
 .avatar-frame {
   position: relative;
   border-radius: var(--radius-md);
-  padding: 12px;
+  padding: 20px 14px 16px;
   background: rgba(5, 6, 10, 0.72);
   border: 1px solid rgba(79, 142, 255, 0.28);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 14px;
+  overflow: visible;
 }
 
 .avatar-ring {
@@ -41,18 +42,36 @@
   padding: 1px;
 }
 
+.avatar-circle-wrap {
+  position: relative;
+  width: 224px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(0, 240, 255, 0.45);
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.18);
+  flex-shrink: 0;
+}
+
+.avatar-circle-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  box-shadow: inset 0 0 22px rgba(5, 8, 15, 0.55);
+}
+
 .avatar-img,
 .avatar-svg-fallback {
-  width: 261px;
-  height: 262px;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
   object-fit: cover;
-  object-position: 35% 58%;
-  /* Centers your face & glasses inside the circle */
-  border: 2px solid rgba(79, 142, 255, 0.65);
-  box-shadow: 0 0 24px rgba(79, 142, 255, 0.35);
+  object-position: 50% 20%;
   display: block;
-  margin: 0 auto 1rem auto;
 }
 
 .avatar-svg-fallback svg {

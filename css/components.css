@@ -922,3 +922,290 @@
     flex-wrap: wrap;
   }
 }
+
+
+/* ==========================================================================
+   BAWA AI — Architecture & RAG Pipeline HUD Modal
+   ========================================================================== */
+
+.project-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.arch-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #00F0FF;
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.arch-trigger-btn:hover {
+  background: rgba(0, 240, 255, 0.16);
+  border-color: #00F0FF;
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.25);
+}
+
+.arch-trigger-inline {
+  margin-top: 10px;
+}
+
+.arch-dialog {
+  width: min(920px, 94vw);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background: #05080F;
+  border: 1px solid rgba(0, 240, 255, 0.28);
+}
+
+.arch-body {
+  padding: 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.arch-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.18);
+  padding-bottom: 14px;
+}
+
+.arch-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.09em;
+  color: #38BDF8;
+  margin-bottom: 4px;
+}
+
+.arch-title {
+  margin: 0;
+  font-size: 1.35rem;
+  color: var(--text-primary);
+}
+
+.arch-status-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #00F0FF;
+  padding: 4px 10px;
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  background: rgba(0, 240, 255, 0.07);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.arch-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.arch-stack-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.arch-node {
+  background: rgba(10, 16, 28, 0.92);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.arch-node--sky {
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.arch-node-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.arch-node-code {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: #38BDF8;
+}
+
+.arch-node-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #00F0FF;
+  background: rgba(0, 240, 255, 0.1);
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  border-radius: 4px;
+  padding: 2px 7px;
+}
+
+.arch-node-badge--sky {
+  color: #38BDF8;
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.arch-node-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.arch-node-name {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #00F0FF;
+  margin: 2px 0 8px;
+}
+
+.arch-node-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  display: grid;
+  gap: 3px;
+}
+
+.arch-connector-v {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+}
+
+.arch-storage-wrapper {
+  background: rgba(10, 16, 28, 0.92);
+  border: 1px dashed rgba(56, 189, 248, 0.4);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.arch-storage-head {
+  margin-bottom: 10px;
+}
+
+.arch-storage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.arch-db-card {
+  background: #05080F;
+  border: 1px solid rgba(0, 240, 255, 0.24);
+  border-radius: 6px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.arch-db-title {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.arch-db-path {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: #00F0FF;
+}
+
+.arch-db-desc {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.arch-rag-flow {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.arch-rag-step {
+  flex: 1 1 120px;
+  min-width: 112px;
+  background: rgba(10, 16, 28, 0.92);
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  border-radius: 6px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.arch-rag-num {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #00F0FF;
+  letter-spacing: 0.08em;
+}
+
+.arch-rag-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.arch-rag-detail {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #38BDF8;
+  line-height: 1.3;
+}
+
+.arch-rag-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00F0FF;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .arch-storage-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .arch-rag-flow {
+    flex-direction: column;
+  }
+
+  .arch-rag-arrow {
+    transform: rotate(90deg);
+    height: 16px;
+  }
+}

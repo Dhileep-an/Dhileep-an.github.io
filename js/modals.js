@@ -8,6 +8,7 @@ import {
   PROJECTS,
   TIMELINE,
   CREDENTIALS,
+  BAWA_ARCHITECTURE,
   buildResumeText
 } from "./data.js";
 import { escapeHtml, showToast, copyToClipboard } from "./utils.js";
@@ -85,6 +86,11 @@ export function openProjectInspector(projectId) {
     <div>
       <div class="inspector-section-label">SYSTEM ARCHITECTURE</div>
       <p class="timeline-summary">${escapeHtml(project.architecture)}</p>
+      ${
+        project.hasArchitectureModal
+          ? `<button class="arch-trigger-btn arch-trigger-inline" type="button" data-open-arch="${escapeHtml(project.id)}">OPEN ARCHITECTURE // RAG DIAGRAM ↗</button>`
+          : ""
+      }
     </div>
 
     <div>
@@ -103,6 +109,111 @@ export function openProjectInspector(projectId) {
   `;
 
   openModal("project-modal");
+}
+
+/**
+ * Renders and opens the dedicated BAWA AI Architecture & RAG Pipeline Modal.
+ */
+export function openArchitectureModal() {
+  const pathEl = document.getElementById("arch-window-path");
+  const bodyEl = document.getElementById("architecture-body");
+  if (!pathEl || !bodyEl) return;
+
+  const arch = BAWA_ARCHITECTURE;
+  pathEl.textContent = arch.path;
+
+  const arrowDownSvg = `
+    <div class="arch-connector arch-connector-v" aria-hidden="true">
+      <svg viewBox="0 0 24 32" width="24" height="32" fill="none">
+        <line x1="12" y1="0" x2="12" y2="24" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="3 3" />
+        <polyline points="6,19 12,26 18,19" stroke="#00F0FF" stroke-width="1.5" fill="none" />
+      </svg>
+    </div>
+  `;
+
+  bodyEl.innerHTML = `
+    <div class="arch-header">
+      <div>
+        <span class="arch-eyebrow">${escapeHtml(arch.subtitle)}</span>
+        <h2 id="arch-modal-title" class="arch-title">${escapeHtml(arch.title)}</h2>
+      </div>
+      <span class="arch-status-pill">● 100% OFFLINE-FIRST</span>
+    </div>
+
+    <!-- Core Runtime Stack -->
+    <div class="arch-section">
+      <div class="inspector-section-label">CORE RUNTIME STACK</div>
+      <div class="arch-stack-flow">
+        ${arch.layers
+          .map(
+            (layer, idx) => `
+              <div class="arch-node arch-node--${escapeHtml(layer.accent)}">
+                <div class="arch-node-head">
+                  <span class="arch-node-code">${escapeHtml(layer.code)}</span>
+                  ${layer.badge ? `<span class="arch-node-badge">${escapeHtml(layer.badge)}</span>` : ""}
+                </div>
+                <div class="arch-node-title">${escapeHtml(layer.title)}</div>
+                <div class="arch-node-name">${escapeHtml(layer.name)}</div>
+                <ul class="arch-node-list">
+                  ${layer.details.map((d) => `<li>${escapeHtml(d)}</li>`).join("")}
+                </ul>
+              </div>
+              ${idx === 0 ? arrowDownSvg : ""}
+            `
+          )
+          .join("")}
+
+        ${arrowDownSvg}
+
+        <!-- Dual SQLite Storage Layer -->
+        <div class="arch-storage-wrapper">
+          <div class="arch-node-head arch-storage-head">
+            <span class="arch-node-code">LAYER 03 // DUAL SQLITE STORAGE</span>
+            <span class="arch-node-badge arch-node-badge--sky">PERSISTENT LOCAL</span>
+          </div>
+          <div class="arch-storage-grid">
+            ${arch.storage
+              .map(
+                (db) => `
+                  <div class="arch-db-card">
+                    <span class="arch-node-code">${escapeHtml(db.code)}</span>
+                    <div class="arch-db-title">${escapeHtml(db.title)}</div>
+                    <code class="arch-db-path">${escapeHtml(db.dbPath)}</code>
+                    <p class="arch-db-desc">${escapeHtml(db.description)}</p>
+                  </div>
+                `
+              )
+              .join("")}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RAG Ingestion Pipeline -->
+    <div class="arch-section">
+      <div class="inspector-section-label">RAG INGESTION &amp; RETRIEVAL PIPELINE</div>
+      <div class="arch-rag-flow" role="list" aria-label="RAG ingestion pipeline steps">
+        ${arch.ragPipeline
+          .map(
+            (item, idx) => `
+              <div class="arch-rag-step" role="listitem">
+                <span class="arch-rag-num">${escapeHtml(item.step)}</span>
+                <div class="arch-rag-title">${escapeHtml(item.title)}</div>
+                <div class="arch-rag-detail">${escapeHtml(item.detail)}</div>
+              </div>
+              ${
+                idx < arch.ragPipeline.length - 1
+                  ? `<div class="arch-rag-arrow" aria-hidden="true">→</div>`
+                  : ""
+              }
+            `
+          )
+          .join("")}
+      </div>
+    </div>
+  `;
+
+  openModal("architecture-modal");
 }
 
 /**
@@ -290,11 +401,19 @@ export function closeFastTrackDrawer() {
  * @param {{ toggleMatrix: () => boolean, toggleOverclock: () => boolean }} actions
  */
 export function initModals(actions) {
-  // Close modals via backdrop or close buttons
+  // Close modals via backdrop or close buttons, or open BAWA AI architecture modal
   document.addEventListener("click", (e) => {
     const closeTarget = e.target.closest("[data-close-modal]");
     if (closeTarget) {
       closeModal(closeTarget.dataset.closeModal);
+      return;
+    }
+
+    const archTrigger = e.target.closest("[data-open-arch]");
+    if (archTrigger) {
+      e.stopPropagation();
+      closeModal("project-modal");
+      openArchitectureModal();
     }
   });
 
@@ -335,6 +454,7 @@ export function initModals(actions) {
       hint: p.category,
       run: () => openProjectInspector(p.id)
     })),
+    { type: "ACT", label: "BAWA AI Architecture & RAG Pipeline", hint: "HUD Modal", run: openArchitectureModal },
     { type: "ACT", label: "Preview Interactive Resume", hint: "Modal", run: openResumeModal },
     { type: "ACT", label: "Download Resume (.TXT)", hint: "Dhileepan_Alagiri_Resume.txt", run: downloadResumeTxt },
     { type: "ACT", label: "Open Recruiter Fast-Track Drawer", hint: "Triple-Click", run: openFastTrackDrawer },
@@ -439,7 +559,7 @@ export function initModals(actions) {
     }
 
     if (e.key === "Escape") {
-      ["command-palette", "project-modal", "resume-modal"].forEach(closeModal);
+      ["command-palette", "project-modal", "architecture-modal", "resume-modal"].forEach(closeModal);
       closeFastTrackDrawer();
     }
   });

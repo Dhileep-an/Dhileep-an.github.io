@@ -79,7 +79,7 @@ export const PROJECTS = [
     status: "ACTIVE // LOCAL-FIRST",
     year: "2026",
     description:
-      "Local offline-first personal assistant and RAG system (renamed from rag_phi4.py). Features a Tkinter desktop GUI, streaming Ollama inference with phi4-mini, SQLite memory (data/bawa.db), and local document RAG with nomic-embed-text (data/documents.db) for PDF, DOCX, TXT, and MD files.",
+      "Local offline-first personal assistant and RAG system. Features a Tkinter desktop GUI, streaming Ollama inference with phi4-mini, SQLite memory (data/bawa.db), and local document RAG with nomic-embed-text (data/documents.db) for PDF, DOCX, TXT, and MD files.",
     stack: [
       "Python",
       "Tkinter",
@@ -219,7 +219,7 @@ export const PROJECTS = [
     filterKey: "ui-audio",
     status: "REBRANDED // ANDROID",
     description:
-      "Hybrid Android music player (rebranded from Last Wave) built with Google Antigravity for local and streaming audio playback.",
+      "Hybrid Android music player built with Google Antigravity for local and streaming audio playback.",
     stack: [
       "Android",
       "Google Antigravity",
@@ -230,7 +230,7 @@ export const PROJECTS = [
     architecture:
       "Hybrid Android media playback application built with Google Antigravity, combining local device audio library indexing with streaming playback under a dark-neon HUD aesthetic.",
     highlights: [
-      "Rebranded from Last Wave to LOST WHALE with refreshed audio player identity.",
+      "Hybrid Android audio player identity with refreshed dark-neon visual styling.",
       "Supports both local device audio playback and streaming audio sources.",
       "Built with Google Antigravity featuring low-glare dark-neon playback controls."
     ],

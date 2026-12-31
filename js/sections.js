@@ -157,7 +157,14 @@ export function initProjectsSection(onInspectProject) {
               ${p.stack.map((tag) => `<span class="stack-tag">${escapeHtml(tag)}</span>`).join("")}
             </div>
             <div class="project-card-footer">
-              <span>Launch App Inspector</span>
+              <div class="project-footer-actions">
+                <span>Launch App Inspector</span>
+                ${
+                  p.hasArchitectureModal
+                    ? `<button class="arch-trigger-btn" type="button" data-open-arch="${escapeHtml(p.id)}" aria-label="Open ${escapeHtml(p.title)} Architecture and RAG Pipeline diagram">ARCHITECTURE // RAG</button>`
+                    : ""
+                }
+              </div>
               <span aria-hidden="true">↗</span>
             </div>
           </article>
