@@ -62,9 +62,11 @@ export function openProjectInspector(projectId) {
             ? `<a href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Demo ↗</a>`
             : ""
         }
-        <a href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          View on GitHub ↗
-        </a>
+        ${
+          project.repoUrl
+            ? `<a href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on GitHub ↗</a>`
+            : ""
+        }
       </div>
     </div>
 
